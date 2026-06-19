@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/sallvainian-ngss-mcp-badge.png)](https://mseep.ai/app/sallvainian-ngss-mcp)
+
 # NGSS MCP Server
 
 [![npm version](https://img.shields.io/npm/v/ngss-mcp.svg)](https://www.npmjs.com/package/ngss-mcp)
